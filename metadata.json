@@ -1,0 +1,6 @@
+{
+  "name": "Saathi Guard",
+  "description": "Multilingual AI companion that understands problems in any language, locates your devices across mobile, laptop, tablet, and smart TV, protects lost devices with trusted family PIN access, and remembers where you keep your things.",
+  "requestFramePermissions": ["microphone", "geolocation", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
