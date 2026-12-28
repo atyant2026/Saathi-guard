@@ -1,0 +1,22 @@
+json
+{
+  "name": "Saathi Guard",
+  "short_name": "Saathi Guard",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "description": "AI Assistant and Family Safety Dashboard",
+  "icons": [
+    {
+      "src": "/android-launchericon-192-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/android-launchericon-512-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
